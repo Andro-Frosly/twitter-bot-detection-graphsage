@@ -1,6 +1,6 @@
 # Deteksi Akun Bot pada Media Sosial Twitter Menggunakan GraphSAGE dengan Pengayaan Fitur Struktural Berbasis Arah dan Bobot Relasi
 
-Repositori ini berisi kode eksplorasi data, visualisasi graf multi-relasi, serta diagram arsitektur untuk proyek **Graf Sains Data** (S1 Sains Data, FMIPA, Universitas Negeri Surabaya — Kelas 2023 D).
+Repositori ini berisi implementasi notebook **Laporan Kemajuan** proyek **Graf Sains Data** (S1 Sains Data, FMIPA, Universitas Negeri Surabaya — Kelas 2023 D).
 
 ## Tim
 
@@ -15,16 +15,21 @@ Repositori ini berisi kode eksplorasi data, visualisasi graf multi-relasi, serta
 
 ```text
 .
-├── assets/                     # Aset gambar pendukung proposal
-│   └── overview-GNN.png
-├── outputs/                    # Hasil visualisasi & diagram yang dihasilkan skrip
-├── scripts/                    # Skrip eksplorasi dan visualisasi Python
-│   ├── explore_mgtab.py
-│   ├── generate_proposal_diagrams.py
-│   ├── visualize_directed_vs_undirected.py
-│   └── visualize_sample_graph.py
+├── assets/
+│   └── overview-GNN.png                      # Referensi GNN Design Space
+├── outputs/                                  # Visualisasi ENA, graf, arsitektur, & grafik latih/validasi
+│   ├── 1_distribusi_kelas_dan_relasi.png
+│   ├── 2_degree_distribution.png
+│   ├── 3_subgraph_following_vs_hashtag.png
+│   ├── 4_sample_multirelational_graph.png
+│   ├── 5_berarah_vs_tak_berarah.png
+│   ├── arsitektur-GNN.jpeg
+│   ├── gambar1_ontologi_mgtab.png
+│   ├── kemajuan_ena_graf.png
+│   └── kemajuan_latih_validasi_evaluasi.png
+├── MGTAB_GraphSAGE_Kemajuan.ipynb            # Notebook utama: ENA, prapemrosesan, fitur struktural, & GraphSAGE
 ├── .gitignore
-├── LICENSE                     # Lisensi MIT (berlaku untuk kode di scripts/)
+├── LICENSE                                   # Lisensi MIT untuk kode proyek
 ├── README.md
 └── requirements.txt
 ```
@@ -36,7 +41,7 @@ Proyek ini menggunakan dataset **MGTAB (Multi-Relational Graph-Based Twitter Acc
 - **Sumber Resmi:** [https://github.com/GraphDetec/MGTAB](https://github.com/GraphDetec/MGTAB)
 - **Publikasi:** Shi et al. (2025). *MGTAB: A Multi-Relational Graph-Based Twitter Account Detection Benchmark*. Neurocomputing. DOI: [10.1016/j.neucom.2025.130490](https://doi.org/10.1016/j.neucom.2025.130490)
 - **Lisensi Dataset:** **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)**
-- **Lisensi Kode Proyek:** Seluruh skrip Python di folder [`scripts/`](scripts/) dilisensikan di bawah **MIT License** — lihat [`LICENSE`](LICENSE).
+- **Lisensi Kode Proyek:** Seluruh kode di dalam notebook dilisensikan di bawah **MIT License** — lihat [`LICENSE`](LICENSE).
 
 ## Instalasi & Penggunaan
 
@@ -60,18 +65,6 @@ Proyek ini menggunakan dataset **MGTAB (Multi-Relational Graph-Based Twitter Acc
    └── labels_stance.pt
    ```
 
-3. **Menjalankan eksplorasi dataset & statistik homofili:**
+3. **Menjalankan seluruh eksperimen & visualisasi:**
 
-   ```bash
-   python scripts/explore_mgtab.py
-   ```
-
-4. **Menghasilkan visualisasi graf & diagram proposal:**
-
-   ```bash
-   python scripts/visualize_sample_graph.py
-   python scripts/visualize_directed_vs_undirected.py
-   python scripts/generate_proposal_diagrams.py
-   ```
-
-Seluruh hasil visualisasi akan disimpan ke folder `outputs/`.
+   Buka dan jalankan seluruh sel pada [`MGTAB_GraphSAGE_Kemajuan.ipynb`](MGTAB_GraphSAGE_Kemajuan.ipynb). Seluruh hasil visualisasi akan tersimpan otomatis ke folder `outputs/`.

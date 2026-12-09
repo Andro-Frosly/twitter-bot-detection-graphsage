@@ -23,3 +23,6 @@ Thumbs.db
 
 # Dataset (tidak di-hosting ulang di GitHub; unduh dari sumber resmi MGTAB)
 dataset/
+
+# Arsip lokal bahan Laporan Akhir (tidak ditampilkan di GitHub pada tahap Kemajuan)
+_arsip_laporan_akhir/
