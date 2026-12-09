@@ -24,6 +24,7 @@ Repositori ini berisi implementasi notebook **Laporan Kemajuan** proyek **Graf S
 │   ├── 5_berarah_vs_tak_berarah.png
 │   ├── arsitektur-GNN.jpeg
 │   ├── gambar1_ontologi_mgtab.png
+│   ├── kemajuan_ena_centrality.png
 │   ├── kemajuan_ena_graf.png
 │   └── kemajuan_latih_validasi_evaluasi.png
 ├── MGTAB_GraphSAGE_Kemajuan.ipynb            # Notebook utama: ENA, prapemrosesan, fitur struktural, & GraphSAGE
