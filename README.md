@@ -20,7 +20,7 @@ Repositori ini berisi implementasi notebook **Laporan Kemajuan** proyek **Graf S
 ├── outputs/                                  # Visualisasi ENA, graf, arsitektur, & grafik latih/validasi
 │   ├── 1_distribusi_kelas_dan_relasi.png
 │   ├── 2_degree_distribution.png
-│   ├── 3_subgraph_following_vs_hashtag.png
+│   ├── 3_subgraph_semua_relasi_berarah_vs_pmi.png
 │   ├── 4_sample_multirelational_graph.png
 │   ├── 5_berarah_vs_tak_berarah.png
 │   ├── arsitektur-GNN.jpeg
